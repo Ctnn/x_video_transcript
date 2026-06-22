@@ -8,6 +8,10 @@ tıkla `.txt`, `.srt` veya `.vtt` indirebilirsiniz. Bir komut satırı arayüzü
 [`faster-whisper`](https://github.com/SYSTRAN/faster-whisper) kullanılır. Her şey
 sizin makinenizde çalışır — ses dışarı gönderilmez, API anahtarı gerekmez.
 
+<p align="center">
+  <img src="assets/demo.gif" alt="X Video Transcript — canlı transkript demosu" width="820">
+</p>
+
 ![Linux](https://img.shields.io/badge/Linux-✓-success) ![Python](https://img.shields.io/badge/Python-3.10+-blue) ![GPU](https://img.shields.io/badge/NVIDIA_GPU-otomatik-76b900)
 
 ## Özellikler

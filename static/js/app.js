@@ -121,7 +121,8 @@ function handleEvent(d) {
     case "metadata":
       meta = d;
       els.metaCard.hidden = false;
-      if (d.thumbnail) els.metaThumb.src = d.thumbnail;
+      if (d.thumbnail) { els.metaThumb.src = d.thumbnail; els.metaThumb.style.display = ""; }
+      else els.metaThumb.style.display = "none";
       els.metaTitle.textContent = d.title;
       els.metaTitle.href = d.webpage_url;
       els.metaUploader.textContent = d.uploader || "";
@@ -291,5 +292,8 @@ document.addEventListener("click", (e) => {
   if (!e.target.closest(".dl-group")) els.dlMenu.hidden = true;
 });
 
-// Default to "text" view once a transcript exists feels cleaner; start timestamped.
+// Hide a broken thumbnail instead of showing an empty/broken image box.
+els.metaThumb.addEventListener("error", () => { els.metaThumb.style.display = "none"; });
+
+// Start in timestamped view; the toggle switches to plain text.
 els.transcript.classList.remove("text-view");
